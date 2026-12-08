@@ -1,0 +1,23 @@
+{
+  "task": "click-3152",
+  "total": 7,
+  "killed": 5,
+  "survivors": [
+    {
+      "kind": "clause",
+      "file": "src/click/core.py",
+      "line": 2786,
+      "desc": "drop clause `self.default is UNSET`",
+      "status": "needs review"
+    },
+    {
+      "kind": "operator",
+      "file": "src/click/core.py",
+      "line": 2786,
+      "desc": "`is` -> `is not`",
+      "status": "needs review"
+    }
+  ],
+  "notes": [],
+  "score": 0.714
+}

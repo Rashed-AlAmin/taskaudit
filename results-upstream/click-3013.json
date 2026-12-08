@@ -1,0 +1,16 @@
+{
+  "task": "click-3013",
+  "total": 7,
+  "killed": 6,
+  "survivors": [
+    {
+      "kind": "operator",
+      "file": "src/click/shell_completion.py",
+      "line": 409,
+      "desc": "`0` -> `-1`",
+      "status": "needs review"
+    }
+  ],
+  "notes": [],
+  "score": 0.857
+}

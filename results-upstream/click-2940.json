@@ -1,0 +1,58 @@
+{
+  "task": "click-2940",
+  "total": 8,
+  "killed": 1,
+  "survivors": [
+    {
+      "kind": "stmt-delete",
+      "file": "src/click/testing.py",
+      "line": 356,
+      "desc": "delete statement",
+      "status": "needs review"
+    },
+    {
+      "kind": "stmt-delete",
+      "file": "src/click/testing.py",
+      "line": 368,
+      "desc": "delete statement",
+      "status": "needs review"
+    },
+    {
+      "kind": "return",
+      "file": "src/click/testing.py",
+      "line": 368,
+      "desc": "return None",
+      "status": "needs review"
+    },
+    {
+      "kind": "stmt-delete",
+      "file": "src/click/testing.py",
+      "line": 358,
+      "desc": "delete statement",
+      "status": "needs review"
+    },
+    {
+      "kind": "stmt-delete",
+      "file": "src/click/testing.py",
+      "line": 370,
+      "desc": "delete statement",
+      "status": "needs review"
+    },
+    {
+      "kind": "hunk",
+      "file": "",
+      "line": 0,
+      "desc": "leave out hunk 2 of the fix",
+      "status": "needs review"
+    },
+    {
+      "kind": "hunk",
+      "file": "",
+      "line": 0,
+      "desc": "leave out hunk 3 of the fix",
+      "status": "needs review"
+    }
+  ],
+  "notes": [],
+  "score": 0.125
+}

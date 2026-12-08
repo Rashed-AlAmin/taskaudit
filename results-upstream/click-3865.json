@@ -1,0 +1,16 @@
+{
+  "task": "click-3865",
+  "total": 50,
+  "killed": 49,
+  "survivors": [
+    {
+      "kind": "operator",
+      "file": "src/click/utils.py",
+      "line": 93,
+      "desc": "`<` -> `<=`",
+      "status": "needs review"
+    }
+  ],
+  "notes": [],
+  "score": 0.98
+}

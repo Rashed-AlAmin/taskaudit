@@ -1,0 +1,51 @@
+{
+  "task": "click-3678",
+  "total": 28,
+  "killed": 22,
+  "survivors": [
+    {
+      "kind": "operator",
+      "file": "src/click/core.py",
+      "line": 1144,
+      "desc": "`3` -> `4`",
+      "status": "needs review"
+    },
+    {
+      "kind": "operator",
+      "file": "src/click/core.py",
+      "line": 1144,
+      "desc": "`3` -> `2`",
+      "status": "needs review"
+    },
+    {
+      "kind": "operator",
+      "file": "src/click/core.py",
+      "line": 1154,
+      "desc": "`3` -> `4`",
+      "status": "needs review"
+    },
+    {
+      "kind": "operator",
+      "file": "src/click/core.py",
+      "line": 1154,
+      "desc": "`3` -> `2`",
+      "status": "needs review"
+    },
+    {
+      "kind": "operator",
+      "file": "src/click/core.py",
+      "line": 1140,
+      "desc": "`is` -> `is not`",
+      "status": "needs review"
+    },
+    {
+      "kind": "hunk",
+      "file": "",
+      "line": 0,
+      "desc": "leave out hunk 3 of the fix",
+      "status": "needs review"
+    }
+  ],
+  "notes": [],
+  "score": 0.786
+}

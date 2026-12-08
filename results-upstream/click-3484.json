@@ -1,0 +1,30 @@
+{
+  "task": "click-3484",
+  "total": 8,
+  "killed": 5,
+  "survivors": [
+    {
+      "kind": "cond",
+      "file": "src/click/core.py",
+      "line": 2665,
+      "desc": "condition -> False",
+      "status": "needs review"
+    },
+    {
+      "kind": "stmt-delete",
+      "file": "src/click/core.py",
+      "line": 2667,
+      "desc": "delete statement",
+      "status": "needs review"
+    },
+    {
+      "kind": "hunk",
+      "file": "",
+      "line": 0,
+      "desc": "leave out hunk 2 of the fix",
+      "status": "needs review"
+    }
+  ],
+  "notes": [],
+  "score": 0.625
+}

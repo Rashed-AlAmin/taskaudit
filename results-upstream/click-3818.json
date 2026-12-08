@@ -1,0 +1,86 @@
+{
+  "task": "click-3818",
+  "total": 41,
+  "killed": 30,
+  "survivors": [
+    {
+      "kind": "cond",
+      "file": "src/click/core.py",
+      "line": 1578,
+      "desc": "condition -> False",
+      "status": "needs review"
+    },
+    {
+      "kind": "cond",
+      "file": "src/click/core.py",
+      "line": 1591,
+      "desc": "condition -> False",
+      "status": "needs review"
+    },
+    {
+      "kind": "cond",
+      "file": "src/click/core.py",
+      "line": 1609,
+      "desc": "condition -> True",
+      "status": "needs review"
+    },
+    {
+      "kind": "cond",
+      "file": "src/click/core.py",
+      "line": 1609,
+      "desc": "condition -> False",
+      "status": "needs review"
+    },
+    {
+      "kind": "cond",
+      "file": "src/click/core.py",
+      "line": 1609,
+      "desc": "negate condition",
+      "status": "needs review"
+    },
+    {
+      "kind": "stmt-delete",
+      "file": "src/click/core.py",
+      "line": 1612,
+      "desc": "delete statement",
+      "status": "needs review"
+    },
+    {
+      "kind": "stmt-delete",
+      "file": "src/click/core.py",
+      "line": 1613,
+      "desc": "delete statement",
+      "status": "needs review"
+    },
+    {
+      "kind": "stmt-delete",
+      "file": "src/click/core.py",
+      "line": 1587,
+      "desc": "delete statement",
+      "status": "needs review"
+    },
+    {
+      "kind": "return",
+      "file": "src/click/core.py",
+      "line": 1587,
+      "desc": "return None",
+      "status": "needs review"
+    },
+    {
+      "kind": "stmt-delete",
+      "file": "src/click/core.py",
+      "line": 1592,
+      "desc": "delete statement",
+      "status": "needs review"
+    },
+    {
+      "kind": "operator",
+      "file": "src/click/core.py",
+      "line": 1609,
+      "desc": "`!=` -> `==`",
+      "status": "needs review"
+    }
+  ],
+  "notes": [],
+  "score": 0.732
+}
