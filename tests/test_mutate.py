@@ -28,7 +28,10 @@ def test_operator_swap_and_constant():
     assert ("operator", "`>=` -> `>`") in k and ("operator", "`5` -> `6`") in k
 
 def test_only_added_lines_are_mutated():
-    assert not kinds(SRC, {4}) - {("return", "return None"), ("stmt-delete", "delete statement"), ("operator", "`0` -> `1`")}
+    orig = SRC.split("\n")
+    for m in mutants_for_file(SRC, "a.py", {4}):
+        new = m.source.split("\n")
+        assert new[:3] == orig[:3]   # lines 1-3 were not added, so they stay untouched
 
 def test_every_mutant_compiles_and_differs():
     for m in mutants_for_file(SRC, "a.py", {2, 3, 4}):
